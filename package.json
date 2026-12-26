@@ -1,0 +1,19 @@
+{
+  "name": "shramii-task-6-login-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1",
+    "playwright-core": "^1.66.1"
+  }
+}
