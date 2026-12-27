@@ -1,18 +1,35 @@
-
 # Sauce Demo Login Automation
 
 ## Project Overview
-Automated testing of Sauce Demo login functionality using Playwright and JavaScript.
+
+Automated testing of Sauce Demo login functionality using Playwright and JavaScript. Test data is maintained separately in a JSON file to improve maintainability and reusability.
 
 ## Application
+
 https://www.saucedemo.com/
 
 ## Technologies Used
+
 - JavaScript
 - Playwright
 - Node.js
 - Chromium
 - Visual Studio Code
+
+## Project Structure
+
+```text
+Shramii-Task-6-Login-Automation/
+├── tests/
+│   ├── login.spec.js
+│   └── test-data/
+│       └── login-data.json
+├── playwright.config.js
+├── package.json
+├── package-lock.json
+├── README.md
+└── .gitignore
+```
 
 ## Test Scenarios
 
@@ -23,6 +40,7 @@ https://www.saucedemo.com/
 | TC-LOGIN-03 | Wrong password login | Login refused with correct error message |
 
 ## Execution Results
+
 - Total tests: 3
 - Passed: 3
 - Failed: 0
@@ -46,5 +64,14 @@ npx playwright test
 npx playwright show-report
 ```
 
+## Test Data Management
+
+Login credentials and expected results are maintained in:
+
+`tests/test-data/login-data.json`
+
+The Playwright test scripts read test data from this JSON file.
+
 ## AI Usage Disclosure
-AI assistance was used for guidance, code structuring, and documentation. The automation tests were executed and verified by the candidate.
+
+AI assistance was used for guidance, code structuring, test-data organization, and documentation. The automation tests were executed and verified by the candidate.
