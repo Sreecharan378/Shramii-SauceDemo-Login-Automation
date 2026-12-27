@@ -1,0 +1,18 @@
+{
+    "url": "https://www.saucedemo.com/",
+    "standardUserLogin": {
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "expectedTitle": "Products"
+    },
+    "lockedOutUserLogin": {
+        "username": "locked_out_user",
+        "password": "secret_sauce",
+        "expectedError": "Epic sadface: Sorry, this user has been locked out."
+    },
+    "wrongPasswordLogin": {
+        "username": "standard_user",
+        "password": "wrong123",
+        "expectedError": "Epic sadface: Username and password do not match any user in this service"
+    }
+}
